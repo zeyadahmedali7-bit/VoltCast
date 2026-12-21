@@ -1,4 +1,4 @@
-# Electricity Production Forecasting: SARIMA vs LSTM
+# ⚡ VoltCast: Electricity Production Forecasting with SARIMA vs LSTM
 
 Time series project that forecasts monthly electricity production with a classical statistical
 model (**SARIMA**) and a deep learning model (**LSTM**), then compares the two.
